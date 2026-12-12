@@ -1,0 +1,14 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+.idea/
+.gemini/
+*.sln
+*.slnx
+*.suo
+*.VC.db
+*.mp4
