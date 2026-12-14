@@ -10,6 +10,7 @@ class UImage;
 class UTextBlock;
 class UMaterialInstanceDynamic;
 class UCooldownComponent;
+class UTexture2D;
 
 UCLASS()
 class COOLDOWNS_API UAbilitySlotWidget : public UUserWidget
@@ -18,8 +19,8 @@ class COOLDOWNS_API UAbilitySlotWidget : public UUserWidget
 	
 
 public: 
-	UFUNCTION(BlueprintCallable, Category = "AbilitySlot")
-	void InitializeSlot(UCooldownComponent* InCooldownComp, FName AbilityID, float CooldownDuration);
+	UFUNCTION(BlueprintCallable, Category = "Cooldown")
+	void InitializeSlot(UCooldownComponent* InCooldownComp, FName InAbilityID, float InCooldownDuration, UTexture2D* InIcon);
 
 private:
 	UPROPERTY()
