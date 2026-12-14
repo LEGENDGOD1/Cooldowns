@@ -74,3 +74,14 @@ void UCooldownComponent::ClearAbilityCooldown(FName AbilityID)
 {
 	CooldownEndTimes.Remove(AbilityID);
 }
+
+bool UCooldownComponent::TryStartAbilityCooldown(FName AbilityID, float CooldownDuration)
+{
+	if (CooldownDuration <= 0.0f || IsAbilityOnCooldown(AbilityID))
+	{
+		return false;
+	}
+
+	StartAbilityCooldown(AbilityID, CooldownDuration);
+	return true;
+}

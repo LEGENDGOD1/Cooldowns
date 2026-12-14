@@ -29,6 +29,9 @@ public:
 	UFUNCTION(BlueprintCallable, Category = "Cooldown")
 	void ClearAbilityCooldown(FName AbilityID);
 
+	UFUNCTION(BlueprintCallable, Category = "Cooldown")
+	bool TryStartAbilityCooldown(FName AbilityID, float CooldownDuration);
+
 protected:
 	virtual void BeginPlay() override;
 };
